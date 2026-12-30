@@ -4,7 +4,7 @@
 
 **在线试玩：** <https://yt32131234.github.io/tuantuan-day-play/>
 
-**下载离线版：** [tuantuan-day.html](https://github.com/yt32131234/tuantuan-day-play/releases/latest/download/tuantuan-day.html)（一个 HTML 文件即全部内容，约 6.3 MB，可完全断网游玩，直接发到手机或电脑浏览器打开即可。）
+**离线版直链：** [tuantuan-day.html](https://yt32131234.github.io/tuantuan-day-play/tuantuan-day.html)（打开后在浏览器中“另存为”即可得到文件；一个 HTML 文件即全部内容，约 6.3 MB，可完全断网游玩，直接发到手机或电脑浏览器打开即可。）
 
 ![App icon](cover.webp)
 
