@@ -4,7 +4,7 @@
 
 **在线试玩：** <https://yt32131234.github.io/tuantuan-day-play/>
 
-**离线版直链：** [tuantuan-day.html](https://yt32131234.github.io/tuantuan-day-play/tuantuan-day.html)（打开后在浏览器中“另存为”即可得到文件；一个 HTML 文件即全部内容，约 6.3 MB，可完全断网游玩，直接发到手机或电脑浏览器打开即可。）
+**离线版直链：** [tuantuan-day.html](https://yt32131234.github.io/tuantuan-day-play/tuantuan-day.html)（打开后在浏览器中“另存为”即可得到文件；一个 HTML 文件即全部内容，约 1.2 MB，可完全断网游玩，直接发到手机或电脑浏览器打开即可。）
 
 ![App icon](cover.webp)
 
@@ -33,8 +33,8 @@
 
 ## 文件与许可
 
-- `index.html`：很小的在线试玩加载页，优先从 jsDelivr 读取本仓库 `v1.0.0` 标签下的完整单文件，再在浏览器中直接显示游戏；失败时自动读取同站点的 `tuantuan-day.html`。
-- `tuantuan-day.html`：完整离线单文件（约 6.3 MB），无任何外链，可直接在手机或电脑浏览器离线打开；也是“离线版直链”指向的文件。
+- `index.html`：与 `tuantuan-day.html` 相同的完整单文件游戏，直接由 GitHub Pages 托管，无第三方 CDN 或后端依赖。
+- `tuantuan-day.html`：同一份完整离线单文件（约 1.2 MB），无任何外链，可直接在手机或电脑浏览器离线打开；也是“离线版直链”指向的文件。
 - `LICENSE`：原创代码、界面、文字、角色与场景以 MIT 许可发布。
 - `THIRD_PARTY_NOTICES.md`：内嵌的站酷快乐体、Noto Sans SC、Fredoka 字体（SIL OFL 1.1）和 Microsoft Huihui 语音来源说明。
 
