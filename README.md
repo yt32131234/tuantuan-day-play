@@ -33,7 +33,8 @@
 
 ## 文件与许可
 
-- `index.html` / `tuantuan-day.html`：游戏本体（两者内容相同，前者供 GitHub Pages 在线访问，后者用于离线下载）。
+- `index.html`：很小的在线试玩加载页，优先从 jsDelivr 读取本仓库 `v1.0.0` 标签下的完整单文件，再在浏览器中直接显示游戏；失败时自动读取同站点的 `tuantuan-day.html`。
+- `tuantuan-day.html`：完整离线单文件（约 6.3 MB），无任何外链，可直接在手机或电脑浏览器离线打开；也是“离线版直链”指向的文件。
 - `LICENSE`：原创代码、界面、文字、角色与场景以 MIT 许可发布。
 - `THIRD_PARTY_NOTICES.md`：内嵌的站酷快乐体、Noto Sans SC、Fredoka 字体（SIL OFL 1.1）和 Microsoft Huihui 语音来源说明。
 
